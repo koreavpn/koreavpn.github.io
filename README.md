@@ -1,4 +1,4 @@
-# 韩国VPN | 11月22日21.2M/S|免费SSR节点/Shadowrocket节点/Singbox节点/Clash节点/V2ray节点免费节点订阅分享  更新时间 2026-11-22 07:57:54
+# 韩国VPN | 12月1日19.5M/S|免费V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点免费节点订阅分享  更新时间 2026-12-01 10:48:11
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://koreavpn.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://koreavpn.github.io/uploads/2026/11/0-20261122.yaml
-- https://koreavpn.github.io/uploads/2026/11/1-20261122.yaml
-- https://koreavpn.github.io/uploads/2026/11/2-20261122.yaml
-- https://koreavpn.github.io/uploads/2026/11/3-20261122.yaml
-- https://koreavpn.github.io/uploads/2026/11/4-20261122.yaml
+- https://koreavpn.github.io/uploads/2026/12/0-20261201.yaml
+- https://koreavpn.github.io/uploads/2026/12/1-20261201.yaml
+- https://koreavpn.github.io/uploads/2026/12/2-20261201.yaml
+- https://koreavpn.github.io/uploads/2026/12/3-20261201.yaml
+- https://koreavpn.github.io/uploads/2026/12/4-20261201.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://koreavpn.github.io/uploads/2026/11/0-20261122.txt
-- https://koreavpn.github.io/uploads/2026/11/1-20261122.txt
-- https://koreavpn.github.io/uploads/2026/11/2-20261122.txt
-- https://koreavpn.github.io/uploads/2026/11/3-20261122.txt
-- https://koreavpn.github.io/uploads/2026/11/4-20261122.txt
+- https://koreavpn.github.io/uploads/2026/12/0-20261201.txt
+- https://koreavpn.github.io/uploads/2026/12/1-20261201.txt
+- https://koreavpn.github.io/uploads/2026/12/2-20261201.txt
+- https://koreavpn.github.io/uploads/2026/12/3-20261201.txt
+- https://koreavpn.github.io/uploads/2026/12/4-20261201.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://koreavpn.github.io/uploads/2026/11/20261122.json
+- https://koreavpn.github.io/uploads/2026/12/20261201.json
 
 ## 更多Clash节点订阅 ：
 
